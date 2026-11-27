@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TUANTOBE(font): the picked font (ui.common.AppFont) for regular, medium and black text; the
+     system's sans-serif families in Theme.NewTube, a font resource in ThemeOverlay.Tuantobe.Font.*. -->
+    <attr name="appFontRegular" format="reference|string" />
+    <attr name="appFontMedium" format="reference|string" />
+    <attr name="appFontBlack" format="reference|string" />
+    <!-- TUANTOBE(loader): the picked loader drawable (Widget.Tuantobe.GlassSpinner, Widget.Tuantobe.Loader). -->
+    <attr name="tuantobeLoader" format="reference" />
+    <!-- TUANTOBE(accent): the picked accent (ui.common.Accent), bright and a deeper one for a light page. -->
+    <attr name="tuantobeAccent" format="color" />
+    <attr name="tuantobeAccentDeep" format="color" />
+    <!-- TUANTOBE(youtube mode): video card corners and the bottom bar's shape; all 0 in
+         ThemeOverlay.Tuantobe.YouTubeMode (ui.common.YouTubeMode). -->
+    <attr name="tuantobeCardCorner" format="dimension" />
+    <attr name="tuantobeRowCorner" format="dimension" />
+    <attr name="tuantobeRelatedCorner" format="dimension" />
+    <attr name="tuantobeNavCorner" format="dimension" />
+    <attr name="tuantobeNavSideMargin" format="dimension" />
+    <attr name="tuantobeNavBottomMargin" format="dimension" />
+    <attr name="tuantobeNavMaxWidth" format="dimension" />
+    <attr name="tuantobeNavTint" format="color" />
+    <attr name="tuantobeNavItemBackground" format="reference" />
+    <attr name="tuantobeNavLiquid" format="boolean" />
+    <!-- TUANTOBE(glass): GlassView's shape and tint. -->
+    <declare-styleable name="GlassView">
+        <attr name="glassCornerRadius" format="dimension" />
+        <attr name="glassTint" format="color" />
+        <attr name="glassLiquid" format="boolean" />
+        <!-- On a surface that is already glass (a frosted sheet): no backdrop of its own, and the
+             tint stays see-through instead of the near-opaque no-backdrop fallback. -->
+        <attr name="glassOnGlass" format="boolean" />
+        <!-- TUANTOBE(issue #118): the widest it grows; centre it with its layout gravity. -->
+        <attr name="glassMaxWidth" format="dimension" />
+        <!-- A flat bar's frost thins out to nothing over this much of its bottom (Settings' top bar). -->
+        <attr name="glassFadeBottom" format="dimension" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "io.tuanhust.tuantobe.debug",
+  "variantName": "stmobileBenchmark",
+  "elements": [
+    {
+      "type": "UNIVERSAL",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 30604,
+      "versionName": "3.6.4",
+      "outputFile": "mobile-stmobile-universal-benchmark.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "armeabi-v7a"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 30604,
+      "versionName": "3.6.4",
+      "outputFile": "mobile-stmobile-armeabi-v7a-benchmark.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "arm64-v8a"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 30604,
+      "versionName": "3.6.4",
+      "outputFile": "mobile-stmobile-arm64-v8a-benchmark.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "x86"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 30604,
+      "versionName": "3.6.4",
+      "outputFile": "mobile-stmobile-x86-benchmark.apk"
+    }
+  ],
+  "elementType": "File",
+  "baselineProfiles": [
+    {
+      "minApi": 28,
+      "maxApi": 30,
+      "baselineProfiles": [
+        "baselineProfiles/1/mobile-stmobile-universal-benchmark.dm",
+        "baselineProfiles/1/mobile-stmobile-armeabi-v7a-benchmark.dm",
+        "baselineProfiles/1/mobile-stmobile-arm64-v8a-benchmark.dm",
+        "baselineProfiles/1/mobile-stmobile-x86-benchmark.dm"
+      ]
+    },
+    {
+      "minApi": 31,
+      "maxApi": 2147483647,
+      "baselineProfiles": [
+        "baselineProfiles/0/mobile-stmobile-universal-benchmark.dm",
+        "baselineProfiles/0/mobile-stmobile-armeabi-v7a-benchmark.dm",
+        "baselineProfiles/0/mobile-stmobile-arm64-v8a-benchmark.dm",
+        "baselineProfiles/0/mobile-stmobile-x86-benchmark.dm"
+      ]
+    }
+  ],
+  "minSdkVersionForDexing": 24
+}
